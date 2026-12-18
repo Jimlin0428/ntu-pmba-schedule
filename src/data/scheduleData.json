@@ -938,8 +938,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "郭佳瑋",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       }
     ]
@@ -952,9 +952,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "魏志平",
+        "hours": 7,
+        "classroom": "共同 203",
         "classType": "ALL"
       },
       {
@@ -1007,8 +1007,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "郭佳瑋",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       },
       {
@@ -1043,9 +1043,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "陳建錦",
+        "hours": 7,
+        "classroom": "共同 203",
         "classType": "ALL"
       }
     ]
@@ -1059,8 +1059,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "郭佳瑋",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       },
       {
@@ -1095,9 +1095,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "陳建錦",
+        "hours": 7,
+        "classroom": "共同 301",
         "classType": "ALL"
       }
     ]
@@ -1143,8 +1143,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "余峻瑜",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       },
       {
@@ -1165,8 +1165,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "余峻瑜",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       },
       {
@@ -1186,9 +1186,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "陳建錦",
+        "hours": 7,
+        "classroom": "共同 203",
         "classType": "ALL"
       }
     ]
@@ -1216,9 +1216,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "魏志平",
+        "hours": 7,
+        "classroom": "共同 203",
         "classType": "ALL"
       }
     ]
@@ -1264,8 +1264,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "余峻瑜",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 7,
+        "classroom": "竹北 107",
         "classType": "ALL"
       },
       {
@@ -1285,9 +1285,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "魏志平",
+        "hours": 7,
+        "classroom": "共同 203",
         "classType": "ALL"
       }
     ]
@@ -1301,8 +1301,8 @@
       {
         "name": "服務與營運管理",
         "teacher": "郭佳瑋 / 余峻瑜",
-        "hours": 0,
-        "classroom": "未定",
+        "hours": 6,
+        "classroom": "共同 201",
         "classType": "ALL"
       }
     ]
@@ -1361,9 +1361,9 @@
     "courses": [
       {
         "name": "人工智慧與商業數據分析",
-        "teacher": "魏",
-        "hours": 0,
-        "classroom": "未定",
+        "teacher": "魏志平 / 陳建錦",
+        "hours": 6,
+        "classroom": "共同 203",
         "classType": "ALL"
       },
       {
