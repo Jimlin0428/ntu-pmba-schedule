@@ -425,7 +425,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 203", "classType": "ALL" },
-      { "name": "人工智慧與商業法制專題", "teacher": "黃銘傑", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "人工智慧與商業法制專題", "teacher": "黃銘傑", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }
     ]
   },
   {
@@ -449,7 +449,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "服務與營運管理", "teacher": "郭佳瑋", "hours": 7, "classroom": "竹北 107", "classType": "ALL" },
-      { "name": "人工智慧與商業法制專題", "teacher": "黃銘傑", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "人工智慧與商業法制專題", "teacher": "黃銘傑", "hours": 0, "classroom": "竹北 105", "classType": "PMLBA" }
     ]
   },
   {
@@ -457,7 +457,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sat",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "楊岳平", "hours": 0, "classroom": "未定", "classType": "PMLBA" }]
+    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "楊岳平", "hours": 0, "classroom": "共同 401", "classType": "PMLBA" }]
   },
   {
     "date": "3月14日",
@@ -473,7 +473,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "服務與營運管理", "teacher": "郭佳瑋", "hours": 7, "classroom": "竹北 107", "classType": "ALL" },
-      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "竹北 105", "classType": "PMLBA" }
     ]
   },
   {
@@ -481,7 +481,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sat",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "楊岳平", "hours": 0, "classroom": "未定", "classType": "PMLBA" }]
+    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "楊岳平", "hours": 0, "classroom": "共同 401", "classType": "PMLBA" }]
   },
   {
     "date": "3月28日",
@@ -511,7 +511,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "服務與營運管理", "teacher": "余峻瑜", "hours": 7, "classroom": "竹北 107", "classType": "ALL" },
-      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "竹北 206", "classType": "PMLBA" }
     ]
   },
   {
@@ -521,7 +521,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "服務與營運管理", "teacher": "余峻瑜", "hours": 7, "classroom": "竹北 107", "classType": "ALL" },
-      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "企業商事法律專題", "teacher": "汪信君", "hours": 0, "classroom": "竹北 105", "classType": "PMLBA" }
     ]
   },
   {
@@ -536,7 +536,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sat",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "陳皓芸", "hours": 0, "classroom": "未定", "classType": "PMLBA" }]
+    "courses": [{ "name": "人工智慧與商業法制專題", "teacher": "陳皓芸", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }]
   },
   {
     "date": "4月25日",
@@ -566,7 +566,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "服務與營運管理", "teacher": "余峻瑜", "hours": 7, "classroom": "竹北 107", "classType": "ALL" },
-      { "name": "人工智慧與商業法制專題", "teacher": "陳皓芸", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "人工智慧與商業法制專題", "teacher": "陳皓芸", "hours": 0, "classroom": "竹北 206", "classType": "PMLBA" }
     ]
   },
   {
@@ -588,14 +588,14 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sun",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "未定", "classType": "PMLBA" }]
+    "courses": [{ "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }]
   },
   {
     "date": "5月29日",
     "day": "Sat",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "未定", "classType": "PMLBA" }]
+    "courses": [{ "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }]
   },
   {
     "date": "5月30日",
@@ -611,7 +611,7 @@ export const scheduleData: ScheduleDay[] = [
     "semester": "1152",
     "courses": [
       { "name": "人工智慧與商業數據分析", "teacher": "魏志平 / 陳建錦", "hours": 6, "classroom": "共同 203", "classType": "ALL" },
-      { "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "未定", "classType": "PMLBA" }
+      { "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }
     ]
   },
 
