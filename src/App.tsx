@@ -40,6 +40,18 @@ export default function App() {
 
   const legendItems = useMemo(() => {
     if (selectedSemester === "1152") {
+      if (selectedGrade === "114") {
+        if (selectedClass.startsWith("PMBA")) {
+          return "協商與領導 · 進階管理個案（不分班） · 連假／特殊";
+        }
+        if (selectedClass.startsWith("PMBM")) {
+          return "生技醫藥產業實務概論 · 進階管理個案（不分班） · 連假／特殊";
+        }
+        if (selectedClass.startsWith("PMLBA")) {
+          return "勞動法 · 經濟刑法 · 民事財產法 · 智財 · 促參法 · 能源與環保 · 連假／特殊";
+        }
+        return "連假／特殊";
+      }
       if (selectedClass.startsWith("PMBA") || selectedClass.startsWith("PMBM")) {
         return "服務與營運管理 · 人工智慧與商業數據分析（不分班） · 連假／特殊";
       }
@@ -65,7 +77,7 @@ export default function App() {
         : "財務/策略 B · 生醫專題 · 連假";
     }
     return "";
-  }, [selectedClass, selectedSemester]);
+  }, [selectedClass, selectedGrade, selectedSemester]);
 
   return (
     <div className="min-h-screen bg-zinc-900 text-white">

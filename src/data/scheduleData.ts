@@ -870,5 +870,260 @@ export const scheduleData: ScheduleDay[] = [
     "grade": "114",
     "semester": "1151",
     "courses": [{ "name": "政府採購法上採購申訴履約爭議問題研究(8)", "teacher": "吳從周", "hours": 8, "classroom": "竹北107", "classType": "PMLBA" }]
+  },
+
+  // ================= 114 級 1152 學期 =================
+  {
+    "date": "2月13日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "竹北 107", "classType": "PMBA" }]
+  },
+  {
+    "date": "2月20日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "竹北 206", "classType": "PMBA" }]
+  },
+  {
+    "date": "2月21日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "陸洛", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "陸洛", "hours": 0, "classroom": "共同 301", "classType": "PMBM" }
+    ]
+  },
+  {
+    "date": "2月27日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "228連假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "2月28日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "228連假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "3月6日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "智財產業專題研究", "teacher": "章忠信", "hours": 0, "classroom": "共同 401", "classType": "PMLBA" },
+      { "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "共同 304", "classType": "PMBA" }
+    ]
+  },
+  {
+    "date": "3月7日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "陳坤志", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "陳坤志", "hours": 0, "classroom": "共同 301", "classType": "PMBM" },
+      { "name": "智財產業專題研究", "teacher": "章忠信", "hours": 0, "classroom": "共同 401", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "3月13日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "共同 304", "classType": "PMBA" }]
+  },
+  {
+    "date": "3月14日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "共同 305", "classType": "PMBM" },
+      { "name": "民事財產法專題", "teacher": "顏佑紘", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "3月20日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "共同 304", "classType": "PMBA" }]
+  },
+  {
+    "date": "3月21日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "朱文儀", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "朱文儀", "hours": 0, "classroom": "共同 301", "classType": "PMBM" }
+    ]
+  },
+  {
+    "date": "3月27日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "協商與領導", "teacher": "戚樹誠", "hours": 0, "classroom": "竹北 107", "classType": "PMBA" }]
+  },
+  {
+    "date": "3月28日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "共同 305", "classType": "PMBM" }]
+  },
+  {
+    "date": "4月3日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "清明連假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "4月4日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "清明連假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "4月10日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "竹北 105", "classType": "PMBM" },
+      { "name": "勞動法專題", "teacher": "王能君", "hours": 0, "classroom": "竹北 205", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "4月11日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "孔令傑", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "孔令傑", "hours": 0, "classroom": "共同 301", "classType": "PMBM" },
+      { "name": "經濟刑法專題", "teacher": "謝煜偉", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "4月17日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "共同 305", "classType": "PMBM" },
+      { "name": "能源利用與環境保護", "teacher": "宮文祥", "hours": 0, "classroom": "共同 306", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "4月24日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "能源利用與環境保護", "teacher": "宮文祥", "hours": 0, "classroom": "共同 306", "classType": "PMLBA" }]
+  },
+  {
+    "date": "4月25日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "余峻瑜 / 賽明成", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "余峻瑜 / 賽明成", "hours": 0, "classroom": "共同 301", "classType": "PMBM" },
+      { "name": "民事財產法專題", "teacher": "顏佑紘", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "5月1日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "勞動節放假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "5月2日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "勞動節放假", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isHoliday": true }]
+  },
+  {
+    "date": "5月8日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "共同 305", "classType": "PMBM" },
+      { "name": "促參法與民營化", "teacher": "詹鎮榮", "hours": 0, "classroom": "竹北 105", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "5月9日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "促參法與民營化", "teacher": "詹鎮榮", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }]
+  },
+  {
+    "date": "5月15日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "竹北 107", "classType": "PMBM" },
+      { "name": "勞動法專題", "teacher": "王能君", "hours": 0, "classroom": "竹北 105", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "5月16日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "孔令傑 / 郭育尚", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "孔令傑 / 郭育尚", "hours": 0, "classroom": "共同 301", "classType": "PMBM" },
+      { "name": "經濟刑法專題", "teacher": "謝煜偉", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }
+    ]
+  },
+  {
+    "date": "5月22日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "竹北 107", "classType": "PMBM" }]
+  },
+  {
+    "date": "5月23日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [
+      { "name": "進階管理個案", "teacher": "郭佳瑋", "hours": 0, "classroom": "共同 301", "classType": "PMBA" },
+      { "name": "進階管理個案", "teacher": "郭佳瑋", "hours": 0, "classroom": "共同 301", "classType": "PMBM" }
+    ]
+  },
+  {
+    "date": "5月30日",
+    "day": "Sun",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "學院畢典", "teacher": "", "hours": 0, "classroom": "", "classType": "ALL", "isSpecial": true }]
+  },
+  {
+    "date": "6月5日",
+    "day": "Sat",
+    "grade": "114",
+    "semester": "1152",
+    "courses": [{ "name": "生技醫藥產業實務概論", "teacher": "何佳安 / 阮大同 / 羅于捷", "hours": 0, "classroom": "共同 305", "classType": "PMBM" }]
   }
 ];
