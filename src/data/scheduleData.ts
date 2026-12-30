@@ -424,7 +424,7 @@ export const scheduleData: ScheduleDay[] = [
     "grade": "115",
     "semester": "1152",
     "courses": [
-      { "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 203", "classType": "ALL" },
+      { "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 201", "classType": "ALL" },
       { "name": "人工智慧與商業法制專題", "teacher": "黃銘傑", "hours": 0, "classroom": "竹北 107", "classType": "PMLBA" }
     ]
   },
@@ -464,7 +464,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sun",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "陳建錦", "hours": 7, "classroom": "共同 203", "classType": "ALL" }]
+    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "陳建錦", "hours": 7, "classroom": "共同 301", "classType": "ALL" }]
   },
   {
     "date": "3月20日",
@@ -529,7 +529,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sun",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "陳建錦", "hours": 7, "classroom": "共同 203", "classType": "ALL" }]
+    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "陳建錦", "hours": 7, "classroom": "共同 301", "classType": "ALL" }]
   },
   {
     "date": "4月24日",
@@ -543,7 +543,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sun",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 203", "classType": "ALL" }]
+    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 201", "classType": "ALL" }]
   },
   {
     "date": "5月1日",
@@ -574,7 +574,7 @@ export const scheduleData: ScheduleDay[] = [
     "day": "Sun",
     "grade": "115",
     "semester": "1152",
-    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 203", "classType": "ALL" }]
+    "courses": [{ "name": "人工智慧與商業數據分析", "teacher": "魏志平", "hours": 7, "classroom": "共同 201", "classType": "ALL" }]
   },
   {
     "date": "5月22日",
@@ -610,7 +610,7 @@ export const scheduleData: ScheduleDay[] = [
     "grade": "115",
     "semester": "1152",
     "courses": [
-      { "name": "人工智慧與商業數據分析", "teacher": "魏志平 / 陳建錦", "hours": 6, "classroom": "共同 203", "classType": "ALL" },
+      { "name": "人工智慧與商業數據分析", "teacher": "魏志平 / 陳建錦", "hours": 6, "classroom": "共同 301", "classType": "ALL" },
       { "name": "企業商事法律專題", "teacher": "邵慶平", "hours": 0, "classroom": "共同 305", "classType": "PMLBA" }
     ]
   },
